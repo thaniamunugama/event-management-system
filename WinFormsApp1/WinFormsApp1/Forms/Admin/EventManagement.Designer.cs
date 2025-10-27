@@ -1,0 +1,140 @@
+﻿namespace Assingment_SDAM.Forms
+{
+    partial class EventManagement
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            dataGridView1 = new DataGridView();
+            button4 = new Button();
+            button5 = new Button();
+            label1 = new Label();
+            pictureBox1 = new PictureBox();
+            panel1 = new Panel();
+            ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
+            SuspendLayout();
+            // 
+            // dataGridView1
+            // 
+            dataGridView1.BackgroundColor = SystemColors.ActiveCaptionText;
+            dataGridView1.BorderStyle = BorderStyle.Fixed3D;
+            dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dataGridView1.GridColor = SystemColors.InfoText;
+            dataGridView1.Location = new Point(32, 143);
+            dataGridView1.Name = "dataGridView1";
+            dataGridView1.RowHeadersWidth = 62;
+            dataGridView1.Size = new Size(807, 404);
+            dataGridView1.TabIndex = 0;
+            dataGridView1.CellContentClick += dataGridView1_CellContentClick;
+            // 
+            // button4
+            // 
+            button4.FlatStyle = FlatStyle.Flat;
+            button4.Font = new Font("Cambria", 12F);
+            button4.ForeColor = Color.FromArgb(78, 124, 206);
+            button4.Location = new Point(579, 578);
+            button4.Name = "button4";
+            button4.Size = new Size(242, 49);
+            button4.TabIndex = 4;
+            button4.Text = "View Event Details";
+            button4.UseVisualStyleBackColor = true;
+            button4.Click += button4_Click;
+            // 
+            // button5
+            // 
+            button5.FlatStyle = FlatStyle.Flat;
+            button5.Font = new Font("Cambria", 12F);
+            button5.ForeColor = Color.FromArgb(78, 124, 206);
+            button5.Location = new Point(32, 578);
+            button5.Name = "button5";
+            button5.Size = new Size(242, 49);
+            button5.TabIndex = 5;
+            button5.Text = "Delete Events";
+            button5.UseVisualStyleBackColor = true;
+            button5.Click += button5_Click;
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Font = new Font("Franklin Gothic Medium Cond", 18F);
+            label1.ForeColor = Color.FromArgb(115, 193, 247);
+            label1.Location = new Point(32, 52);
+            label1.Name = "label1";
+            label1.Size = new Size(326, 42);
+            label1.TabIndex = 6;
+            label1.Text = "-EVENT MANAGEMENT-";
+            // 
+            // pictureBox1
+            // 
+            pictureBox1.Image = Properties.Resources.home_button;
+            pictureBox1.Location = new Point(771, 44);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(50, 50);
+            pictureBox1.TabIndex = 8;
+            pictureBox1.TabStop = false;
+            pictureBox1.Click += pictureBox1_Click;
+            // 
+            // panel1
+            // 
+            panel1.BackColor = Color.White;
+            panel1.BorderStyle = BorderStyle.Fixed3D;
+            panel1.Location = new Point(32, 108);
+            panel1.Name = "panel1";
+            panel1.Size = new Size(807, 2);
+            panel1.TabIndex = 9;
+            // 
+            // EventManagement
+            // 
+            AutoScaleDimensions = new SizeF(10F, 25F);
+            AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.Black;
+            ClientSize = new Size(874, 662);
+            Controls.Add(panel1);
+            Controls.Add(pictureBox1);
+            Controls.Add(label1);
+            Controls.Add(button5);
+            Controls.Add(button4);
+            Controls.Add(dataGridView1);
+            Name = "EventManagement";
+            Text = "EventManagement";
+            Load += EventManagement_Load;
+            ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
+            ResumeLayout(false);
+            PerformLayout();
+        }
+
+        #endregion
+
+        private DataGridView dataGridView1;
+        private Button button4;
+        private Button button5;
+        private Label label1;
+        private PictureBox pictureBox1;
+        private Panel panel1;
+    }
+}
